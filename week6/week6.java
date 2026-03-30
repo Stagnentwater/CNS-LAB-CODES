@@ -1,0 +1,19 @@
+import java.util.Base64;
+import javax.crypto.Cipher;
+import javax.crypto.KeyGenerator;
+import javax.crypto.SecretKey;
+
+public class week6 {
+    public static void main(String[] args) throws Exception {
+        String s = "Hello, Rijndael AES!";
+        SecretKey key = KeyGenerator.getInstance("AES").generateKey();
+        Cipher c = Cipher.getInstance("AES");
+
+        c.init(Cipher.ENCRYPT_MODE, key);
+        String e = Base64.getEncoder().encodeToString(c.doFinal(s.getBytes()));
+        c.init(Cipher.DECRYPT_MODE, key);
+
+        System.out.println("Encrypted: " + e);
+        System.out.println("Decrypted: " + new String(c.doFinal(Base64.getDecoder().decode(e))));
+    }
+}
