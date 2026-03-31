@@ -12,6 +12,16 @@ javac week11/week11.java
 java -cp week11 week11
 ```
 
+## Sample input and output
+```text
+Input:
+Text: Hello World
+
+Output:
+Enter text: Hello World
+MD5: B10A8DB164E0754105B7A99BE72E3FE5
+```
+
 ## Notes
 - The structure is very similar to the SHA-1 week, but with `MessageDigest.getInstance("MD5")`.
-- Capture at least one sample input and hash output when you add the final implementation.
+- This repo version already uses a console input flow, so documenting one sample string and digest is enough for the record.

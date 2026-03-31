@@ -20,6 +20,42 @@ javac week3/week3_c.java
 java -cp week3 week3_c
 ```
 
+## Sample input and output
+### Caesar Cipher (`week3_a.java`)
+```text
+Input:
+Text: Hello World
+Key: 3
+
+Output:
+Enter text: Hello World
+Enter key: 3
+Encrypted: Khoor Zruog
+Decrypted: Hello World
+```
+
+### Substitution Cipher (`week3_b.java`)
+```text
+Input:
+Text: Hello World
+
+Output:
+Enter text: Hello World
+Encrypted: svool dliow
+Decrypted: hello world
+```
+
+### Hill Cipher (`week3_c.java`)
+```text
+Input:
+Text: ACT
+
+Output:
+Enter 3-letter text: ACT
+Encrypted: POH
+Decrypted: ACT
+```
+
 ## Notes
 - The reference repo already has `week3_a.java` and `week3_b.java`.
 - The reference repo leaves `week3_c.java` empty, so Hill Cipher still needs a proper implementation if we follow that repo.

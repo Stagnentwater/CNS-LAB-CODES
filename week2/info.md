@@ -12,6 +12,18 @@ gcc week2/week2.c -o week2/week2.exe
 .\week2\week2.exe
 ```
 
+## Sample input and output
+```text
+Input:
+ABC
+
+Output:
+Enter text: ABC
+AND: ABC
+OR : [non-printable DEL characters]
+XOR: >=<
+```
+
 ## Notes
 - The manual shows all three bitwise operations in the same program.
 - Save the printed outputs separately if you want to include observations in the final record.
